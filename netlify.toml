@@ -1,0 +1,7 @@
+[functions]
+directory = "netlify/functions"
+
+[[redirects]]
+from = "/data"
+to = "/.netlify/functions/data"
+status = 200
